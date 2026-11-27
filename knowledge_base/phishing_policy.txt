@@ -1,0 +1,5 @@
+Report suspected phishing emails with the Report Phishing button in Outlook. Do not forward the email, click its links, or open its attachments.
+
+If you clicked a link or entered your password in a suspicious email, change your password immediately and call the IT Service Desk. Fast reporting limits the damage.
+
+IT will never ask for your password or MFA code by email, chat, or phone.

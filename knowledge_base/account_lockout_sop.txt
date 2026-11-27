@@ -1,0 +1,5 @@
+Accounts lock after 5 failed sign-in attempts and unlock automatically after 15 minutes. Do not keep retrying during the lockout, as each attempt restarts the timer.
+
+To reset a forgotten password, use the self-service password reset portal and verify with your registered MFA method. Passwords must be at least 14 characters.
+
+If you no longer have access to your MFA method, call the IT Service Desk. A technician will verify your identity with your manager before resetting MFA.

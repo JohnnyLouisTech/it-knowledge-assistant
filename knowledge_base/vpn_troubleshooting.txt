@@ -1,0 +1,5 @@
+VPN error 809 means the local network is blocking the VPN connection. Switch to a different network or your phone's hotspot, then reconnect. If it still fails, open a ticket with the IT Service Desk.
+
+If the VPN connects but internal sites will not load, disconnect the VPN, restart your laptop, and connect again. This refreshes your DNS settings.
+
+The VPN disconnects automatically after 12 hours. Save your work before long sessions and reconnect when prompted.
